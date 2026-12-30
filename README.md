@@ -17,9 +17,9 @@ Browse selected work across disciplines: **[Google Drive Portfolio](https://driv
 
 ## Featured Projects
 - **ClueCrafters: Decoding Secrets in the Haunted Manor** — Solo Unreal Engine 5.2 horror survival game (BSc thesis, 2024)
-- **Aeronautical VR Trainer** — Interactive VR training simulation
+- **Aeronautical VR Trainer** — Proposed VR training simulation concept *(concept / not yet executed)*
 
 ## Tools & Stack
 - **Game & Real-Time:** Unreal Engine, Unity 3D, Substance Painter
-- **3D & Rendering:** 3ds Max, Blender, Maya, V-Ray
+- **3D & Rendering:** 3ds Max, V-Ray, Maya, Blender
 - **Film & Post:** DaVinci Resolve, After Effects, Premiere Pro, Photoshop, Illustrator, Lightroom Classic
